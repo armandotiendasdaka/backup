@@ -9,6 +9,7 @@
 
     <x-nav-link href="admin" text="PRUEBA" />
 
+    <h1>Prueba de heard</h1>
     {{ $users }}
 </body>
 </html>
